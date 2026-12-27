@@ -10,6 +10,7 @@ Code from the Coding Kermit YouTube channel: small, real projects you can build 
 | Offline talking AI assistant | [talking-ai](talking-ai) |
 | Downloads folder organizer | [file-organizer](file-organizer) |
 | Chat with your PDF offline (RAG) | [chat-with-pdf](chat-with-pdf) |
+| Change 1 picture, AI redoes the whole video (LTX 2.5 + Ripple, ComfyUI) | [ltx-ripple](ltx-ripple) |
 
 Download everything: green **Code** button, then **Download ZIP**.
 
