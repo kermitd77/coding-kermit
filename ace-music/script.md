@@ -150,8 +150,8 @@ M: Let me guess. It's about frogs.
 
 K: Close. It's a funny song about coding.
 
-## boss | Making the coding song
-SCREEN song studio: rock, then funk, then lofi. No boss character
+## song | Making the coding song
+SCREEN song studio: rock, then funk, then lofi.
 
 K: I started with a rock song. Big guitars, big energy, the kind of thing you play while deleting a database.
 
